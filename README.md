@@ -41,16 +41,7 @@
 
 ---
 
-## 🚀 Featured Projects
 
-### 🛒 CampusCart
-A college marketplace project designed to help students buy and sell products.
-
-- Frontend: HTML, CSS, JavaScript
-- Focus: Student marketplace experience
-- Status: In Development
-
----
 
 ## 📚 Currently Learning
 
